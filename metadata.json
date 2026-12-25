@@ -1,0 +1,6 @@
+{
+  "name": "Dotless Mono",
+  "description": "Self-hosted JetBrains Mono specimen with dotless zero glyphs, cached offline as a Progressive Web App.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
